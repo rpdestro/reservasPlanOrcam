@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "simulacao-abas",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\RENATO~1.DES\\AppData\\Local\\Temp\\claude\\1522d19c2d942c4e\\94c13dd2-24b1-4edd-a0c5-d7c39787ee8c\\scratchpad\\servir.ps1"],
+      "port": 8765
+    }
+  ]
+}
